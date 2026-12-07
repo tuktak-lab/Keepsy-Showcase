@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.env*
+*.sql
+*.webm
+*.mp4
+capture/
+.playwright*/
+.vscode/
+.DS_Store
+Thumbs.db
